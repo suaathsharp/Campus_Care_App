@@ -1,0 +1,90 @@
+# Flutter / Dart / generic
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+/build/
+/coverage/
+*.lock
+*.log
+*.tmp
+*.temp
+*.swp
+*.DS_Store
+*.class
+*.pyc
+*.orig
+*.rej
+*.so
+*.dylib
+*.dll
+*.exe
+
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code settings - keep this commented if you want to store workspace config
+# .vscode/
+
+# Flutter specific
+**/doc/api/
+**/ios/Flutter/.last_build_id
+**/generated_plugin_registrant.dart
+**/flutter_export_environment.sh
+
+# Android build artifacts
+/android/.gradle/
+/android/app/build/
+/android/build/
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+
+# iOS build artifacts
+/ios/Pods/
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+/ios/Flutter/Generated.xcconfig
+/ios/ServiceDefinitions.json
+/ios/Runner/GeneratedPluginRegistrant.*
+/ios/Runner/*.xcworkspace
+/ios/Runner/xcuserdata/
+/ios/Runner/Flutter/Generated.xcconfig
+
+# macOS build artifacts
+/macos/Flutter/ephemeral/
+/macos/Runner/GeneratedPluginRegistrant.*
+/macos/Flutter/Flutter.framework
+/macos/Flutter/Flutter.podspec
+/macos/Runner/xcuserdata/
+
+# Web build artifacts
+/web/**/build/
+/web/**/packages/
+
+# Firebase / secrets
+.env
+.env.*
+*.keystore
+*.jks
+
+# Generated or plugin files
+/flutter_export_environment.sh
+/.flutter-plugins
+/.flutter-plugins-dependencies
+
+# Misc
+*.lock
+.idea/
+.vscode/
+.DS_Store
+pubspec.lock
+
+# Optional: ignore local settings
+/local.properties
+
+# Optional: ignore generated Xcode project files
+/ios/Runner.xcodeproj/project.xcworkspace/
